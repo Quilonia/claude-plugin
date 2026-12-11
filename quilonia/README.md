@@ -27,7 +27,8 @@ anyone can verify the answer.
 1. Install the plugin from the Claude directory, or in Claude Code:
 
    ```
-   /plugin install quilonia --marketplace quilonia/claude-plugin
+   /plugin marketplace add Quilonia/claude-plugin
+   /plugin install quilonia@quilonia
    ```
 
    Claude adds the Quilonia connector.
