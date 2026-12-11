@@ -1,0 +1,19 @@
+{
+  "name": "quilonia",
+  "displayName": "Quilonia",
+  "version": "1.0.0",
+  "description": "Ask your company's documents in Quilonia from Claude. Answers cite the document, page and quoted passage, with a link to verify each source.",
+  "author": {
+    "name": "Quilonia",
+    "email": "support@quilonia.com",
+    "url": "https://quilonia.com"
+  },
+  "homepage": "https://quilonia.com/en/docs/connectors",
+  "license": "MIT",
+  "keywords": ["documents", "knowledge-base", "citations", "company-docs", "rag"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://quilonia.com/en/docs/connectors",
+  "supportUrl": "https://quilonia.com/en/docs/connectors",
+  "privacyPolicyUrl": "https://quilonia.com/en/legal/privacidad",
+  "termsOfServiceUrl": "https://quilonia.com/en/legal/terminos"
+}

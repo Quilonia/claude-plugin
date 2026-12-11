@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "quilonia": {
+      "type": "http",
+      "url": "https://api.quilonia.com/mcp"
+    }
+  }
+}

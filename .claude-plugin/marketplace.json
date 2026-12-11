@@ -1,0 +1,18 @@
+{
+  "name": "quilonia",
+  "description": "Quilonia plugins: ask your company's documents from Claude and get answers that cite the document and page.",
+  "owner": {
+    "name": "Quilonia",
+    "email": "support@quilonia.com",
+    "url": "https://quilonia.com"
+  },
+  "plugins": [
+    {
+      "name": "quilonia",
+      "source": "./quilonia",
+      "description": "Connects Claude to your Quilonia workspace and adds skills to answer from company documents with verifiable citations.",
+      "category": "productivity",
+      "tags": ["documents", "knowledge-base", "citations", "rag"]
+    }
+  ]
+}
